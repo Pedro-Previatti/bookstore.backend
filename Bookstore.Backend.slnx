@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Bookstore.Backend.Api/Bookstore.Backend.Api.csproj" />
+  </Folder>
+</Solution>
